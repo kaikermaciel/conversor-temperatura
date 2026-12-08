@@ -1,0 +1,8 @@
+# Etapa 2 do pipeline: container de TESTE (isolado do container de build)
+services:
+  test:
+    build:
+      context: .
+      dockerfile: docker/test/Dockerfile
+    image: conversor-temperatura-test:latest
+    container_name: conversor-test

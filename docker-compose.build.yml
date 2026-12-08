@@ -1,0 +1,8 @@
+# Etapa 1 do pipeline: container de BUILD
+services:
+  build:
+    build:
+      context: .
+      dockerfile: docker/build/Dockerfile
+    image: conversor-temperatura-build:latest
+    container_name: conversor-build
